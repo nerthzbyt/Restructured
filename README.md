@@ -1,3 +1,13 @@
+# NERTZ Quant Engine
+
+> Bybit Spot research · market microstructure · AI-assisted analysis
+
+**Project status:** research / engineering. The documented historical exchange evaluations do not establish net profitability or current production readiness. Review the configuration and verify the current revision before enabling execution.
+
+---
+
+## Original project documentation
+
 # Restructured — NerT Quant Engine v5
 
 Motor de trading cuantitativo para **Bybit Spot** con agente autónomo **NerT AI PRO**, integración **Qwen LLM**, métricas de microestructura validadas en exchange y laboratorio de perfiles de orden.
